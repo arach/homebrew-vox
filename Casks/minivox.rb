@@ -1,6 +1,6 @@
 cask "minivox" do
-  version "0.4.1"
-  sha256 "c779f04f8a47f7ebd486d153c0252a0731514c065169173cd86d89ce38dd7743"
+  version "0.4.4"
+  sha256 "e6cd3e73c403af8bca96a6de10dbf4f013664769f2b897d1d3a724800066b779"
 
   url "https://github.com/arach/vox/releases/download/v#{version}/Minivox.dmg",
       verified: "github.com/arach/vox/"
